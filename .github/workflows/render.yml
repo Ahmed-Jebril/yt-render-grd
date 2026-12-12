@@ -1,0 +1,41 @@
+# Renders every job in jobs/ (or the ones changed in this push) and uploads the MP4s + upload text as an artifact.
+name: render-games-review-done
+on:
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "Optional: one job folder (e.g. jobs/2026-12-14_short-roblox-odd-one-out). Empty = all jobs."
+        required: false
+        default: ""
+  push:
+    paths: ["jobs/**", "render.py", "core.py", "music.py", "skins/**", ".github/workflows/render.yml"]
+concurrency:
+  group: render-grd-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg && ffmpeg -version | head -1
+      - name: Install Python deps
+        run: python3 -m pip install -r requirements.txt
+      - name: Validate manifests
+        run: python3 render.py --check ${{ github.event.inputs.job }}
+      - name: Render
+        run: python3 render.py --out out ${{ github.event.inputs.job }}
+      - name: Summary
+        if: always()
+        run: |
+          echo "## GRD renders" >> "$GITHUB_STEP_SUMMARY"
+          for r in out/*.report.json; do [ -f "$r" ] && python3 -c "import json,sys;d=json.load(open(sys.argv[1]));print(f\"- **{d['output_file']}** ready={d['ready']} · {d['duration_s']} s · {d['size_mb']} MB · {d['loudness_lufs']} LUFS · {d['render_seconds']['total']} s\")" "$r" >> "$GITHUB_STEP_SUMMARY"; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: grd-renders-${{ github.run_number }}
+          path: out/
+          retention-days: 30
