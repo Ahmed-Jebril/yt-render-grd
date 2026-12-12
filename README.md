@@ -26,7 +26,7 @@ tools/               CREATIVE SIDE ONLY: make_voice.py, build_logo.py (the runne
 ## Running it
 
 ```bash
-sudo apt-get install -y ffmpeg libfribidi0     # ffmpeg 6.1.1; fribidi enables Raqm text layout (must match)
+sudo apt-get install -y ffmpeg libfribidi0     # ffmpeg 6.1.1; fribidi = Raqm text layout (already on GitHub runners)
 python3 -m pip install -r requirements.txt     # Pillow 13.0.0, numpy, scipy
 python3 render.py                              # every jobs/*/manifest.json -> ./out
 python3 render.py jobs/<job>                   # one job
@@ -57,7 +57,7 @@ Exit code 1 if a manifest is invalid or an output fails a check. **Only mark a v
 | Audio | music bed levelled to −16 LUFS ×0.8, sidechain-ducked under the voice (threshold 0.03, ratio 8, 20/350 ms), limiter 0.95; AAC 192 kb/s 48 kHz stereo. Same chain as the creative side's `mux.sh` + `mix_voice.sh`, so it lands about −17.6 LUFS like the existing Shorts |
 | Length | 30–50 s (set by the skin timeline; validated) |
 | Subtitles | burned in, Anton white on a dark pill with the skin's accent outline, centred at y≈1560 (above the Shorts UI zone), only while a line is spoken |
-| Determinism | fixed 4 encode parts × 1 x264 thread each; same Pillow/numpy/scipy/ffmpeg → same frames (`video_frames_md5`) |
+| Determinism | drawn frames are pixel-identical on any machine with the pinned versions (`sample_frame_md5` in report.json). The H.264 bytes are reproducible on the same CPU type (4 parts × 1 x264 thread) but differ slightly between CPU types (x264 SIMD float paths), so compare `sample_frame_md5`, not file hashes |
 
 ## GRD rules the renderer enforces
 
