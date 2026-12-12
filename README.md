@@ -26,7 +26,7 @@ tools/               CREATIVE SIDE ONLY: make_voice.py, build_logo.py (the runne
 ## Running it
 
 ```bash
-sudo apt-get install -y ffmpeg                 # Ubuntu 24.04: ffmpeg 6.1.1
+sudo apt-get install -y ffmpeg libfribidi0     # ffmpeg 6.1.1; fribidi enables Raqm text layout (must match)
 python3 -m pip install -r requirements.txt     # Pillow 13.0.0, numpy, scipy
 python3 render.py                              # every jobs/*/manifest.json -> ./out
 python3 render.py jobs/<job>                   # one job

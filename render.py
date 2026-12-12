@@ -182,6 +182,14 @@ def loudness(path):
     return (float(i.group(1)) if i else None), (float(p.group(1)) if p else None)
 
 
+def _feat(k):
+    import PIL.features as F
+    try:
+        return F.version(k)
+    except Exception:
+        return None
+
+
 def frames_md5(path):
     r = run(["ffmpeg", "-v", "error", "-i", path, "-map", "0:v", "-f", "md5", "-"])
     return r.stdout.strip().replace("MD5=", "")
@@ -279,9 +287,12 @@ def render(job, out, preview=False):
            "video_frames_md5": frames_md5(final), "render_seconds": {"frames": round(t1 - t0, 1), "audio_mux": round(t2 - t1, 1), "total": round(time.time() - t0, 1)},
            "toolkit_version": TOOLKIT_VERSION,
            "env": {"python": sys.version.split()[0], "pillow": __import__("PIL").__version__, "numpy": __import__("numpy").__version__,
-                   "scipy": __import__("scipy").__version__, "ffmpeg": run(["ffmpeg", "-version"]).stdout.split("\n")[0], "cpus": os.cpu_count()}}
+                   "scipy": __import__("scipy").__version__, "freetype": _feat("freetype2"), "raqm": _feat("raqm"), "ffmpeg": run(["ffmpeg", "-version"]).stdout.split("\n")[0], "cpus": os.cpu_count()}}
+    _init(job, m)
+    rep["sample_frame_md5"] = {f"{t:.2f}": hashlib.md5(frame(t).tobytes()).hexdigest() for t in skin.preview_times()}
     with open(os.path.join(out, f"{name}.report.json"), "w") as f:
         json.dump(rep, f, indent=2)
+    print("REPORT " + json.dumps(rep))
     print(f"[{'READY' if rep['ready'] else 'NOT READY'}] {m['output_file']}  {fdur:.2f}s  {size / 1e6:.2f} MB  {lufs} LUFS  ({rep['render_seconds']['total']}s)")
     for k, v in checks.items():
         if not v: print("   FAILED check:", k)
