@@ -12,6 +12,8 @@ on:
 concurrency:
   group: render-grd-${{ github.ref }}
   cancel-in-progress: false
+permissions:
+  contents: write
 jobs:
   render:
     runs-on: ubuntu-24.04
@@ -39,3 +41,14 @@ jobs:
           name: grd-renders-${{ github.run_number }}
           path: out/
           retention-days: 30
+      - name: Hand finished videos to the uploader (handover/<run> branch)
+        if: success() && github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          python3 tools/to_publish.py --out out --dest handover
+          if [ -d handover/publish/queue ] && [ -n "$(ls -A handover/publish/queue)" ]; then
+            cd handover && git init -q && git checkout -q -b "handover/${{ github.run_number }}"
+            git config user.name "grd-render-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A && git commit -qm "GRD renders from run ${{ github.run_number }} for the uploader"
+            git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" "handover/${{ github.run_number }}"
+            echo "- handed over on branch **handover/${{ github.run_number }}**" >> "$GITHUB_STEP_SUMMARY"
+          fi
