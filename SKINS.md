@@ -7,9 +7,15 @@ picks one, and the content (questions, answers, texts) comes from the manifest.
 | skin | look | default music | first used |
 |---|---|---|---|
 | `locker` | school hallway, 2x2 blue lockers with label plates, wall-clock timer, odd locker turns red and swings open (ODD ONE!), green ticks | `poppunk` | Mon 14 Dec 2026 (Roblox Odd One Out) |
+| `fireworks` | New Year's Eve: night skyline, fireworks, 4 gold marquee panels, ball-drop countdown pole = timer, right panel lights gold + bursts | `trap` | Fri 1 Jan 2027 (GTA New Year quiz) |
+| `reef` | underwater: light rays, kelp, rising bubbles, answers in 4 air bubbles, AIR bar of 10 bubbles = timer, wrong bubbles pop, CORRECT! | `chip` | Sat 2 Jan 2027 (Minecraft quiz) |
+| `arcade` | retro arcade: neon grid floor, CRT screen with scanlines, 4 arcade buttons (red/blue/green/yellow), 5 coins drain + INSERT COIN = timer, +1000 HIGH SCORE! | `dnb` | Sun 3 Jan 2027 (CoD quiz) |
+| `departures` | station departure board: split-flap question, 4 PLATFORM rows, DEPARTS IN 0:05 + station clock = timer, BOARDING (green) / CANCELLED (red) | `funk` | Mon 4 Jan 2027 (EA FC quiz) |
 
 Before each batch, check the playbook style table and use a skin + music style that hasn't run recently. Re-using a skin is
 only OK with a clearly different theme (change colours, scene props and music); otherwise build a new one.
+
+The four 2027 skins share `skins/_quiz4.py` (4-answer quiz, same timeline as locker, content key `answer` = right option, intro drawn fully from frame 1).
 
 ## Adding a skin (creative side)
 

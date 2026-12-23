@@ -1,0 +1,110 @@
+{
+  "format_version": 1,
+  "channel": "Games Review Done",
+  "job_id": "GRD-S-20270104-ea-fc-departures-quiz",
+  "video_type": "short",
+  "slot": {
+    "date": "2027-01-04",
+    "time": "07:00",
+    "timezone": "Australia/Sydney"
+  },
+  "related_video": "Best-Selling Games of All Time — #1 Isn't Minecraft (long-form, 26 Dec)",
+  "title": "EA FC Quiz: Can You Get 4/4 Before the Train Leaves? 🚆 #shorts",
+  "description": "4 EA Sports FC questions from easy to insane 🚆 The old name, the first FC game, its cover star and the year it all began. Pick your platform before the train leaves! Comment your score 👇\n\n#eafc #easportsfc #fifa #footballquiz #gamingquiz #shorts\n\nSources (checked 23 Dec 2026):\n• EA Sports FC 24 was the first EA Sports FC game after FIFA 23, with Erling Haaland on the standard cover: https://en.wikipedia.org/wiki/EA_Sports_FC_24\n• FIFA International Soccer (1993) was the first game in EA's FIFA series: https://en.wikipedia.org/wiki/FIFA_International_Soccer\n\nAnswers: FIFA · EA Sports FC 24 · Erling Haaland · 1993",
+  "tags": [
+    "ea fc",
+    "ea sports fc",
+    "fifa",
+    "ea fc quiz",
+    "football quiz",
+    "haaland",
+    "gaming quiz",
+    "games review done",
+    "shorts"
+  ],
+  "pinned_comment": "What did you score? 🚆 Old-school FIFA or EA FC: which was better?",
+  "made_for_kids": false,
+  "skin": "departures",
+  "music": {
+    "style": "funk"
+  },
+  "output_file": "GRD_Mon04_0700_EA_FC_Quiz.mp4",
+  "content": {
+    "game": "EA FC",
+    "title": "DEPARTURES QUIZ",
+    "tagline": "Pick before the train leaves! 4/4?",
+    "rounds": [
+      {
+        "level": "EASY",
+        "question": "Before EA Sports FC, the\nseries was called…",
+        "options": [
+          "PES",
+          "FIFA",
+          "MADDEN",
+          "EFOOTBALL"
+        ],
+        "answer": 1,
+        "why": "It was FIFA until FIFA 23"
+      },
+      {
+        "level": "MEDIUM",
+        "question": "What was the FIRST\nEA Sports FC game?",
+        "options": [
+          "FC 23",
+          "FC 24",
+          "FC 25",
+          "FC 26"
+        ],
+        "answer": 1,
+        "why": "EA Sports FC 24 (2023)"
+      },
+      {
+        "level": "HARD",
+        "question": "Who was on the cover\nof EA Sports FC 24?",
+        "options": [
+          "MBAPPE",
+          "MESSI",
+          "HAALAND",
+          "BELLINGHAM"
+        ],
+        "answer": 2,
+        "why": "Erling Haaland (standard edition)"
+      },
+      {
+        "level": "INSANE",
+        "question": "The very first EA FIFA\ngame came out in…",
+        "options": [
+          "1989",
+          "1993",
+          "1998",
+          "2001"
+        ],
+        "answer": 1,
+        "why": "FIFA International Soccer, 1993"
+      }
+    ],
+    "outro": {
+      "line1": "HOW MANY",
+      "line2": "DID YOU GET?",
+      "comment": "Comment your score _/4",
+      "subscribe": "SUBSCRIBE FOR PART 2"
+    }
+  },
+  "lines": [
+    {
+      "id": "FC1",
+      "text": "EA FC quiz. Pick before the train leaves!",
+      "at": "intro+0.2"
+    },
+    {
+      "id": "FC2",
+      "text": "Subscribe before the insane one!",
+      "at": "r4+1.2"
+    },
+    {
+      "id": "FC3",
+      "text": "Comment your score out of four!",
+      "at": "out+0.4"
+    }
+  ]
+}

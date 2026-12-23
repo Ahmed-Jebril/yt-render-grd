@@ -91,7 +91,99 @@ def poppunk(S, cue):
         for m in (57, 64, 69, 73): S.tone(m, 1.5, 0.06, c, 1.5, wav="saw")
 
 
-STYLES = {"poppunk": poppunk}
+def _sfx(S, cue, tick_f=1500, hit="ding"):
+    np_, tt, add, lp, noise = np, S.tt, S.add, S.lp, S.noise
+    for c in cue("tick"): t = tt(0.05); add(np_.sin(2 * np_.pi * tick_f * t) * np_.exp(-t * 70), c, 0.1)
+    for c in cue("whoosh"): S.whoosh(c, 0.22)
+    for c in cue("hit"):
+        t = tt(0.6); add((np_.sin(2 * np_.pi * 1319 * t) + 0.6 * np_.sin(2 * np_.pi * 1976 * t)) * np_.exp(-t * 6), c, 0.18)
+    for c in cue("big"):
+        for m in (60, 64, 67, 72): S.tone(m, 1.6, 0.06, c, 1.5, wav="saw")
+
+
+def trap(S, cue):
+    """trap 140 bpm half-time: gliding 808, clap on 3, rolling hats, bell melody (fireworks skin, 1 Jan 2027; first used 24 Nov 2026)"""
+    np_, tt, mf, add, lp, noise = np, S.tt, S.mf, S.add, S.lp, S.noise
+    b = 60 / 140; bar = 4 * b; roots = [45, 45, 41, 43]; bell = [69, 72, 76, 72, 69, 72, 74, 71]
+    for i in range(int(S.DUR / bar) + 1):
+        t0 = i * bar; r = roots[i % 4]
+        t = tt(bar * 0.9); f = mf(r - 12) * (1 + 0.5 * np_.exp(-t * 30))
+        add(np_.tanh(2 * np_.sin(2 * np_.pi * np_.cumsum(f) / SR)) * np_.exp(-t * 1.2), t0, 0.5)
+        for kt in (0, 2.5 * b): S.kick(t0 + kt, 0.8, 45, 130)
+        S.snare(t0 + 2 * b, 0.45, 5000)
+        steps = [x * b / 2 for x in range(8)] + ([3 * b + k * b / 6 for k in range(6)] if i % 2 else [])
+        for st in steps: S.hat(t0 + st, 0.14)
+        if i >= 1:
+            for k, m in enumerate(bell): S.tone(m + 12, b * 0.9, 0.1, t0 + k * b / 2, 4, (1, 0.4))
+    _sfx(S, cue, 1800)
+
+
+def chip(S, cue):
+    """8-bit chiptune 150 bpm: square-wave arpeggio lead, square bass, noise snare (reef skin, 2 Jan 2027; first used 25 Nov 2026)"""
+    np_, tt, mf, add = np, S.tt, S.mf, S.add
+
+    def sq(f, d, duty=0.5):
+        t = tt(d); return np_.where((t * f) % 1 < duty, 1.0, -1.0) * np_.exp(-t * 3)
+    b = 60 / 150; bar = 4 * b
+    mel = [72, 76, 79, 76, 77, 81, 84, 81, 74, 77, 81, 77, 79, 83, 86, 83]; bass = [48, 53, 50, 55]
+    for i in range(int(S.DUR / bar) + 1):
+        t0 = i * bar
+        for e in range(8): add(sq(mf(mel[(i * 8 + e) % 16]), b / 2 * 0.8, 0.25), t0 + e * b / 2, 0.06)
+        for q in range(4):
+            add(sq(mf(bass[i % 4] - 12), b * 0.9), t0 + q * b, 0.08)
+            t = tt(0.12); add(np_.sign(S.rng.standard_normal(len(t))) * np_.exp(-t * 40), t0 + q * b + b / 2, 0.04)
+            t = tt(0.15); f = 150 * np_.exp(-t * 20) + 40; add(np_.sign(np_.sin(2 * np_.pi * np_.cumsum(f) / SR)) * np_.exp(-t * 20), t0 + q * b, 0.1)
+    for c in cue("tick"): t = tt(0.08); add(np_.where((t * 1200) % 1 < 0.5, 1, -1) * np_.exp(-t * 30), c, 0.07)   # bubble pop blip
+    for c in cue("whoosh"): S.whoosh(c, 0.2, 2000)
+    for c in cue("hit"): t = tt(0.4); f = np_.where(t < 0.1, 988, 1319); add(np_.where((t * f) % 1 < 0.5, 1, -1) * np_.exp(-t * 5), c, 0.12)
+    for c in cue("big"):
+        for k, m in enumerate((72, 76, 79, 84)): add(sq(mf(m), 0.3, 0.5), c + k * 0.1, 0.08)
+
+
+def dnb(S, cue):
+    """drum and bass 172 bpm: two-step kicks, snares on 2 and 4, reese bass (arcade skin, 3 Jan 2027; first used 25 Nov 2026)"""
+    np_, tt, mf, add, lp = np, S.tt, S.mf, S.add, S.lp
+    b = 60 / 172; bar = 4 * b
+    for i in range(int(S.DUR / bar) + 1):
+        t0 = i * bar
+        for kt in (0, 2.5 * b): S.kick(t0 + kt, 0.85, 50, 150)
+        for st in (b, 3 * b): S.snare(t0 + st, 0.42, 7000)
+        for e in range(8): S.hat(t0 + e * b / 2, 0.11)
+        t = tt(bar); r = mf([38, 38, 41, 36][i % 4])
+        s = (2 * ((t * r) % 1) - 1) + (2 * ((t * r * 1.007) % 1) - 1); add(lp(s.astype(np_.float32), 300) * 0.5, t0, 0.33)
+    for c in cue("tick"): t = tt(0.07); add(np_.sin(2 * np_.pi * 2000 * t) * np_.exp(-t * 40), c, 0.1)   # coin blip
+    for c in cue("whoosh"): S.whoosh(c, 0.22)
+    for c in cue("hit"):   # arcade power-up sweep
+        t = tt(0.5); f = 400 + 1600 * t / 0.5; add(np_.where((np_.cumsum(f) / SR) % 1 < 0.5, 1, -1) * np_.exp(-t * 3), c, 0.1)
+    for c in cue("big"):
+        t = tt(1.0); add(np_.sin(2 * np_.pi * (45 + 80 * np_.exp(-t * 10)) * t) * np_.exp(-t * 3), c, 0.6)
+
+
+def funk(S, cue):
+    """funk 112 bpm: slap-ish bass line, clavinet stabs, tight hats (departures skin, 4 Jan 2027; first used 26 Nov 2026)"""
+    np_, tt, mf, add, lp = np, S.tt, S.mf, S.add, S.lp
+    b = 60 / 112; bar = 4 * b; bl = [40, 40, 52, 40, 43, 45, 40, 47]
+    for i in range(int(S.DUR / bar) + 1):
+        t0 = i * bar
+        for q in range(4):
+            S.kick(t0 + q * b, 0.75, 55, 120)
+            if q in (1, 3): S.snare(t0 + q * b, 0.38, 6500)
+            for h in range(4): S.hat(t0 + q * b + h * b / 4, 0.07)
+        for e in range(8):
+            t = tt(b / 2 * 0.7); f = mf(bl[e]); s = np_.sin(2 * np_.pi * f * t) + 0.5 * np_.sign(np_.sin(2 * np_.pi * f * t))
+            add(lp(s.astype(np_.float32), 900) * np_.exp(-t * 7), t0 + e * b / 2, 0.33)
+        for e in (1, 3, 5, 7):
+            for m in (64, 67, 71): S.tone(m, 0.12, 0.05, t0 + e * b / 2, 25, wav="saw")
+    for c in cue("tick"): t = tt(0.05); add(np_.sin(2 * np_.pi * 1100 * t) * np_.exp(-t * 60), c, 0.1)   # station clock
+    for c in cue("whoosh"): S.whoosh(c, 0.22, 2500)
+    for c in cue("hit"):   # station chime (two-tone)
+        for k, fr in enumerate((784, 659)):
+            t = tt(0.7); add(np_.sin(2 * np_.pi * fr * t) * np_.exp(-t * 4), c + k * 0.22, 0.15)
+    for c in cue("big"):
+        for m in (55, 59, 62, 67): S.tone(m, 1.5, 0.06, c, 1.5, wav="saw")
+
+
+STYLES = {"poppunk": poppunk, "trap": trap, "chip": chip, "dnb": dnb, "funk": funk}
 
 
 def make_music(style, dur, cues, out):

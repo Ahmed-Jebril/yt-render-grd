@@ -1,0 +1,110 @@
+{
+  "format_version": 1,
+  "channel": "Games Review Done",
+  "job_id": "GRD-S-20270102-minecraft-underwater-quiz",
+  "video_type": "short",
+  "slot": {
+    "date": "2027-01-02",
+    "time": "07:00",
+    "timezone": "Australia/Sydney"
+  },
+  "related_video": "Best-Selling Games of All Time — #1 Isn't Minecraft (long-form, 26 Dec)",
+  "title": "Minecraft Quiz: Can You Get 4/4 Before Your Air Runs Out? 🫧 #shorts",
+  "description": "4 Minecraft questions from easy to insane 🫧 Ender pearls, Nether portals, the End portal and stack sizes. Answer before your air runs out! Comment your score 👇\n\n#minecraft #minecraftquiz #gamingquiz #gaming #shorts\n\nSources (checked 23 Dec 2026):\n• Endermen drop ender pearls; ender pearls and snowballs stack to 16: https://www.tynker.com/minecraft/items/view/ender_pearl/\n• Nether portals are built from obsidian: https://minecraft-archive.fandom.com/wiki/Nether_Portal\n• An End portal needs 12 frames, each filled with an eye of ender: https://minecraft.wiki/w/End_Portal\n\nAnswers: Enderman · Obsidian · 12 · 16",
+  "tags": [
+    "minecraft",
+    "minecraft quiz",
+    "minecraft trivia",
+    "ender pearl",
+    "nether portal",
+    "end portal",
+    "gaming quiz",
+    "games review done",
+    "shorts"
+  ],
+  "pinned_comment": "What did you score? 🫧 Give us a Minecraft question for Part 2!",
+  "made_for_kids": false,
+  "skin": "reef",
+  "music": {
+    "style": "chip"
+  },
+  "output_file": "GRD_Sat02_0700_Minecraft_Quiz.mp4",
+  "content": {
+    "game": "MINECRAFT",
+    "title": "UNDERWATER QUIZ",
+    "tagline": "Answer before your air runs out! 4/4?",
+    "rounds": [
+      {
+        "level": "EASY",
+        "question": "Which mob drops\nender pearls?",
+        "options": [
+          "CREEPER",
+          "ENDERMAN",
+          "ZOMBIE",
+          "SKELETON"
+        ],
+        "answer": 1,
+        "why": "Endermen drop ender pearls"
+      },
+      {
+        "level": "MEDIUM",
+        "question": "What block do you need\nfor a Nether portal?",
+        "options": [
+          "DIAMOND",
+          "BEDROCK",
+          "OBSIDIAN",
+          "NETHERRACK"
+        ],
+        "answer": 2,
+        "why": "The frame is built from obsidian"
+      },
+      {
+        "level": "HARD",
+        "question": "How many eyes of ender\nfill an End portal?",
+        "options": [
+          "8",
+          "10",
+          "12",
+          "16"
+        ],
+        "answer": 2,
+        "why": "12 frames, one eye of ender each"
+      },
+      {
+        "level": "INSANE",
+        "question": "How many snowballs\nfit in one stack?",
+        "options": [
+          "8",
+          "16",
+          "32",
+          "64"
+        ],
+        "answer": 1,
+        "why": "Snowballs stack to 16 (like ender pearls)"
+      }
+    ],
+    "outro": {
+      "line1": "HOW MANY",
+      "line2": "DID YOU GET?",
+      "comment": "Comment your score _/4",
+      "subscribe": "SUBSCRIBE FOR PART 2"
+    }
+  },
+  "lines": [
+    {
+      "id": "MC1",
+      "text": "Minecraft quiz. Beat the air timer!",
+      "at": "intro+0.2"
+    },
+    {
+      "id": "MC2",
+      "text": "Subscribe before the insane one!",
+      "at": "r4+1.2"
+    },
+    {
+      "id": "MC3",
+      "text": "Comment your score out of four!",
+      "at": "out+0.4"
+    }
+  ]
+}
