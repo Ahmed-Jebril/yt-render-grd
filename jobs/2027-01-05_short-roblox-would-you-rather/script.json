@@ -1,0 +1,136 @@
+{
+  "format_version": 1,
+  "channel": "Games Review Done",
+  "job_id": "GRD-S-20270105-roblox-would-you-rather",
+  "video_type": "short",
+  "slot": {
+    "date": "2027-01-05",
+    "time": "07:00",
+    "timezone": "Australia/Sydney"
+  },
+  "related_video": "Most-Visited Roblox Games Ever, Ranked (long-form, 2 Jan)",
+  "title": "Would You Rather: Roblox Edition 🎢 Can You Pick All 6? #shorts",
+  "description": "Would you rather own Brookhaven or Blox Fruits? 🎢 6 Roblox choices, 4 seconds each, and no skipping! Mostly A or mostly B? Comment your 6 picks 👇\n\n#roblox #wouldyourather #brookhaven #bloxfruits #gaming #shorts\n\nThis is an opinion game, there are no wrong answers. Games mentioned: https://www.roblox.com",
+  "tags": [
+    "roblox",
+    "would you rather",
+    "roblox would you rather",
+    "brookhaven",
+    "blox fruits",
+    "this or that",
+    "roblox challenge",
+    "gaming",
+    "games review done",
+    "shorts"
+  ],
+  "pinned_comment": "Comment your 6 picks (A or B) 🎢 Which one was impossible to choose?",
+  "made_for_kids": false,
+  "skin": "themepark",
+  "music": {
+    "style": "surfrock"
+  },
+  "output_file": "GRD_Tue05_0700_Roblox_Would_You_Rather.mp4",
+  "content": {
+    "question": "WOULD YOU\nRATHER?",
+    "tagline": "6 Roblox picks. No skipping!",
+    "rounds": [
+      {
+        "level": "PICK 1",
+        "prompt": "In Roblox, would you rather...",
+        "a": [
+          "💰",
+          "1 MILLION\nROBUX"
+        ],
+        "b": [
+          "🎩",
+          "EVERY\nLIMITED ITEM"
+        ]
+      },
+      {
+        "level": "PICK 2",
+        "prompt": "Which game would you own?",
+        "a": [
+          "🏡",
+          "OWN\nBROOKHAVEN"
+        ],
+        "b": [
+          "🍎",
+          "OWN\nBLOX FRUITS"
+        ]
+      },
+      {
+        "level": "PICK 3",
+        "prompt": "Never deal with this again:",
+        "a": [
+          "📶",
+          "NEVER LAG\nAGAIN"
+        ],
+        "b": [
+          "🔒",
+          "NEVER GET\nSCAMMED"
+        ]
+      },
+      {
+        "level": "PICK 4",
+        "prompt": "Which is worse?",
+        "a": [
+          "🧗",
+          "OBBY WITH NO\nCHECKPOINTS"
+        ],
+        "b": [
+          "👻",
+          "HORROR GAME\nALONE, 3 AM"
+        ]
+      },
+      {
+        "level": "PICK 5",
+        "prompt": "Pick your future:",
+        "a": [
+          "🛠️",
+          "MAKE A\nHIT GAME"
+        ],
+        "b": [
+          "🎥",
+          "BECOME\nFAMOUS"
+        ]
+      },
+      {
+        "level": "PICK 6",
+        "prompt": "You must lose one!",
+        "a": [
+          "🐶",
+          "LOSE YOUR\nBEST PET"
+        ],
+        "b": [
+          "👕",
+          "LOSE YOUR\nAVATAR"
+        ]
+      }
+    ],
+    "outro": {
+      "a_type": "MOSTLY A?",
+      "a_text": "THE BUILDER",
+      "b_type": "MOSTLY B?",
+      "b_text": "THE CELEBRITY",
+      "comment": "Comment your 6 picks: A or B",
+      "subscribe": "SUBSCRIBE FOR PART 2"
+    }
+  },
+  "lines": [
+    {
+      "id": "RW1",
+      "text": "Would you rather? Roblox edition!",
+      "at": "intro+0.2"
+    },
+    {
+      "id": "RW2",
+      "text": "Subscribe before the hardest one!",
+      "at": "r6+0.8"
+    },
+    {
+      "id": "RW3",
+      "text": "Mostly A, or mostly B?",
+      "at": "out+0.5"
+    }
+  ]
+}

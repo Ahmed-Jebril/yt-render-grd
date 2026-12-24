@@ -8,7 +8,7 @@ on:
         required: false
         default: ""
   push:
-    paths: ["jobs/**", "render.py", "core.py", "music.py", "skins/**", ".github/workflows/render.yml"]
+    paths: ["jobs/**", "render.py", "core.py", "music.py", "groove.py", "skins/**", ".github/workflows/render.yml"]
 concurrency:
   group: render-grd-${{ github.ref }}
   cancel-in-progress: false

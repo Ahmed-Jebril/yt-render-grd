@@ -1,0 +1,135 @@
+{
+  "format_version": 1,
+  "channel": "Games Review Done",
+  "job_id": "GRD-S-20270110-fortnite-this-or-that",
+  "video_type": "short",
+  "slot": {
+    "date": "2027-01-10",
+    "time": "07:00",
+    "timezone": "Australia/Sydney"
+  },
+  "related_video": "48 Minecraft Questions: Easy to INSANE (long-form, 9 Jan)",
+  "title": "Fortnite This or That 🎨 Build or Zero Build? #shorts",
+  "description": "Build or Zero Build? Shotgun or sniper? 🎨 6 Fortnite choices, 4 seconds each. Pick before the spray can runs out! Comment your 6 picks 👇\n\n#fortnite #thisorthat #zerobuild #fortnitebattleroyale #gaming #shorts\n\nThis is an opinion game, there are no wrong answers. Game info: https://www.fortnite.com",
+  "tags": [
+    "fortnite",
+    "this or that",
+    "fortnite this or that",
+    "zero build",
+    "build or zero build",
+    "fortnite challenge",
+    "gaming",
+    "games review done",
+    "shorts"
+  ],
+  "pinned_comment": "Comment your 6 picks (A or B) 🎨 Build or Zero Build: which side are you on?",
+  "made_for_kids": false,
+  "skin": "graffiti",
+  "music": {
+    "style": "oldskool"
+  },
+  "output_file": "GRD_Sun10_0700_Fortnite_This_or_That.mp4",
+  "content": {
+    "question": "THIS OR\nTHAT?",
+    "tagline": "6 Fortnite picks. Be honest!",
+    "rounds": [
+      {
+        "level": "PICK 1",
+        "prompt": "How do you start a match?",
+        "a": [
+          "🔥",
+          "HOT DROP"
+        ],
+        "b": [
+          "🤫",
+          "QUIET LOOT"
+        ]
+      },
+      {
+        "level": "PICK 2",
+        "prompt": "One weapon only:",
+        "a": [
+          "💥",
+          "SHOTGUN"
+        ],
+        "b": [
+          "🎯",
+          "SNIPER"
+        ]
+      },
+      {
+        "level": "PICK 3",
+        "prompt": "Who are you playing with?",
+        "a": [
+          "🧍",
+          "SOLO"
+        ],
+        "b": [
+          "🤝",
+          "FULL SQUAD"
+        ]
+      },
+      {
+        "level": "PICK 4",
+        "prompt": "Go back in time?",
+        "a": [
+          "🕰️",
+          "CHAPTER 1"
+        ],
+        "b": [
+          "🚀",
+          "RIGHT NOW"
+        ]
+      },
+      {
+        "level": "PICK 5",
+        "prompt": "How do you want to win?",
+        "a": [
+          "👑",
+          "0 KILLS,\n1ST PLACE"
+        ],
+        "b": [
+          "⚔️",
+          "20 KILLS,\n2ND PLACE"
+        ]
+      },
+      {
+        "level": "PICK 6",
+        "prompt": "The big one:",
+        "a": [
+          "🧱",
+          "BUILD"
+        ],
+        "b": [
+          "🏃",
+          "ZERO BUILD"
+        ]
+      }
+    ],
+    "outro": {
+      "a_type": "MOSTLY A?",
+      "a_text": "THE LEGEND",
+      "b_type": "MOSTLY B?",
+      "b_text": "THE STRATEGIST",
+      "comment": "Comment your 6 picks: A or B",
+      "subscribe": "SUBSCRIBE FOR PART 2"
+    }
+  },
+  "lines": [
+    {
+      "id": "FG1",
+      "text": "Fortnite: this or that? Go!",
+      "at": "intro+0.2"
+    },
+    {
+      "id": "FG2",
+      "text": "Subscribe before the big one!",
+      "at": "r6+0.8"
+    },
+    {
+      "id": "FG3",
+      "text": "Comment your six picks!",
+      "at": "out+0.5"
+    }
+  ]
+}

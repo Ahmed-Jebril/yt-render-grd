@@ -1,0 +1,136 @@
+{
+  "format_version": 1,
+  "channel": "Games Review Done",
+  "job_id": "GRD-S-20270112-roblox-this-or-that",
+  "video_type": "short",
+  "slot": {
+    "date": "2027-01-12",
+    "time": "07:00",
+    "timezone": "Australia/Sydney"
+  },
+  "related_video": "48 Minecraft Questions: Easy to INSANE (long-form, 9 Jan)",
+  "title": "Roblox This or That 🪩 Pick Your Favourite Games! #shorts",
+  "description": "Adopt Me! or Brookhaven? Grow a Garden or Steal a Brainrot? 🪩 6 Roblox choices, 4 seconds each. Pick before the beat drops! Comment your 6 picks 👇\n\n#roblox #thisorthat #adoptme #brookhaven #stealabrainrot #gaming #shorts\n\nThis is an opinion game, there are no wrong answers. Games mentioned: https://www.roblox.com",
+  "tags": [
+    "roblox",
+    "this or that",
+    "roblox this or that",
+    "adopt me",
+    "brookhaven",
+    "steal a brainrot",
+    "grow a garden",
+    "gaming",
+    "games review done",
+    "shorts"
+  ],
+  "pinned_comment": "Comment your 6 picks (A or B) 🪩 Which Roblox game do you play the most?",
+  "made_for_kids": false,
+  "skin": "dancefloor",
+  "music": {
+    "style": "disco"
+  },
+  "output_file": "GRD_Tue12_0700_Roblox_This_or_That.mp4",
+  "content": {
+    "question": "THIS OR\nTHAT?",
+    "tagline": "6 Roblox picks. Trust your gut!",
+    "rounds": [
+      {
+        "level": "PICK 1",
+        "prompt": "Where do you play?",
+        "a": [
+          "📱",
+          "PHONE OR\nTABLET"
+        ],
+        "b": [
+          "💻",
+          "PC OR\nCONSOLE"
+        ]
+      },
+      {
+        "level": "PICK 2",
+        "prompt": "Pick your town:",
+        "a": [
+          "🐣",
+          "ADOPT ME!"
+        ],
+        "b": [
+          "🏘️",
+          "BROOKHAVEN"
+        ]
+      },
+      {
+        "level": "PICK 3",
+        "prompt": "Which one scares you more?",
+        "a": [
+          "🚪",
+          "DOORS"
+        ],
+        "b": [
+          "🐷",
+          "PIGGY"
+        ]
+      },
+      {
+        "level": "PICK 4",
+        "prompt": "Test your skills:",
+        "a": [
+          "🗼",
+          "TOWER\nOF HELL"
+        ],
+        "b": [
+          "🔫",
+          "RIVALS"
+        ]
+      },
+      {
+        "level": "PICK 5",
+        "prompt": "Your avatar style:",
+        "a": [
+          "🟨",
+          "CLASSIC\nBLOCKY"
+        ],
+        "b": [
+          "✨",
+          "FULL\nDRIP"
+        ]
+      },
+      {
+        "level": "PICK 6",
+        "prompt": "Only one survives!",
+        "a": [
+          "🌱",
+          "GROW A\nGARDEN"
+        ],
+        "b": [
+          "🧠",
+          "STEAL A\nBRAINROT"
+        ]
+      }
+    ],
+    "outro": {
+      "a_type": "MOSTLY A?",
+      "a_text": "THE CLASSIC",
+      "b_type": "MOSTLY B?",
+      "b_text": "THE TRENDSETTER",
+      "comment": "Comment your 6 picks: A or B",
+      "subscribe": "SUBSCRIBE FOR PART 2"
+    }
+  },
+  "lines": [
+    {
+      "id": "RD1",
+      "text": "Roblox: this or that? Quick!",
+      "at": "intro+0.2"
+    },
+    {
+      "id": "RD2",
+      "text": "Subscribe before the last pick!",
+      "at": "r6+0.8"
+    },
+    {
+      "id": "RD3",
+      "text": "Which game won? Comment!",
+      "at": "out+0.5"
+    }
+  ]
+}

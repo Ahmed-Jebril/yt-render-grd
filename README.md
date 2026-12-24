@@ -15,6 +15,7 @@ and shares no files or styles with them.
 render.py            runner: validate -> frames (4 parallel parts) -> music -> mix -> checks -> report
 core.py              GRD drawing helpers (ported 1:1 from the creative toolkit) + subtitle pill + logo
 music.py             music styles + SFX (numpy/scipy synth, no samples)
+groove.py            table-driven music styles (one row per style), loaded by music.py
 skins/               one module per look (locker.py = 14 Dec Roblox Odd One Out). See SKINS.md
 assets/fonts/        Anton, Inter Black/Bold, Noto Color Emoji (OFL / Apache-2.0 licences included)
 assets/brand/        GamesReviewDone_profile.png (top-right logo on every video)

@@ -1,0 +1,122 @@
+{
+  "format_version": 1,
+  "channel": "Games Review Done",
+  "job_id": "GRD-S-20270107-fortnite-treasure-quiz",
+  "video_type": "short",
+  "slot": {
+    "date": "2027-01-07",
+    "time": "07:00",
+    "timezone": "Australia/Sydney"
+  },
+  "related_video": "Most-Visited Roblox Games Ever, Ranked (long-form, 2 Jan)",
+  "title": "Fortnite Quiz: Find the Treasure With 5/5 🗺️ #shorts",
+  "description": "5 Fortnite questions from easy to insane 🗺️ Match size, wall cost, the giant cube, the meteor and your material limit. Answer before the trail reaches the X! Comment your score 👇\n\n#fortnite #fortnitequiz #fortnitechapter1 #gamingquiz #gaming #shorts\n\nSources (checked 24 Dec 2026):\n• Up to 100 players in a standard match: https://en.wikipedia.org/wiki/Fortnite_Battle_Royale\n• A wall costs 10 materials, and you can carry 500 of each: https://games.gg/fortnite/guides/fortnite-building-guide/\n• The purple cube nicknamed Kevin: https://upcomer.com/fortnites-cube-kevin-wrecks-part-of-tilted-towers-transforms-loot-lake\n• The Season 4 meteor turned Dusty Depot into Dusty Divot: https://www.engadget.com/2018/05/01/fortnite-update-season-four-dusty-divot-comet\n\nAnswers: 100 · 10 · Kevin · Dusty Divot · 500",
+  "tags": [
+    "fortnite",
+    "fortnite quiz",
+    "fortnite trivia",
+    "kevin the cube",
+    "dusty divot",
+    "fortnite chapter 1",
+    "gaming quiz",
+    "games review done",
+    "shorts"
+  ],
+  "pinned_comment": "What did you score? 🗺️ Which old Fortnite location do you miss most?",
+  "made_for_kids": false,
+  "skin": "treasuremap",
+  "music": {
+    "style": "shanty"
+  },
+  "output_file": "GRD_Thu07_0700_Fortnite_Treasure_Quiz.mp4",
+  "content": {
+    "game": "FORTNITE",
+    "title": "TREASURE QUIZ",
+    "tagline": "5/5 finds the treasure!",
+    "rounds": [
+      {
+        "level": "EASY",
+        "question": "How many players fit in a\nstandard Battle Royale match?",
+        "options": [
+          "50",
+          "75",
+          "100",
+          "150"
+        ],
+        "answer": 2,
+        "why": "Up to 100 players in one match"
+      },
+      {
+        "level": "EASY",
+        "question": "How much wood does\none wall cost?",
+        "options": [
+          "5",
+          "10",
+          "25",
+          "50"
+        ],
+        "answer": 1,
+        "why": "10 of any material per wall"
+      },
+      {
+        "level": "MEDIUM",
+        "question": "What did fans call the\ngiant purple cube?",
+        "options": [
+          "KEVIN",
+          "STEVE",
+          "BOB",
+          "CUBERT"
+        ],
+        "answer": 0,
+        "why": "Kevin the Cube, Chapter 1"
+      },
+      {
+        "level": "HARD",
+        "question": "The meteor turned\nDusty Depot into...?",
+        "options": [
+          "CRATER\nCREEK",
+          "DUSTY\nDIVOT",
+          "METEOR\nMILE",
+          "RISKY\nREELS"
+        ],
+        "answer": 1,
+        "why": "Season 4 opened with Dusty Divot"
+      },
+      {
+        "level": "INSANE",
+        "question": "Max of EACH material you can\ncarry in standard Battle Royale?",
+        "options": [
+          "300",
+          "500",
+          "750",
+          "999"
+        ],
+        "answer": 1,
+        "why": "500 wood, 500 stone, 500 metal"
+      }
+    ],
+    "outro": {
+      "line1": "DID YOU FIND",
+      "line2": "THE TREASURE?",
+      "comment": "Comment your score _/5",
+      "subscribe": "SUBSCRIBE FOR PART 2"
+    }
+  },
+  "lines": [
+    {
+      "id": "FQ1",
+      "text": "Fortnite quiz. Find the treasure!",
+      "at": "intro+0.3"
+    },
+    {
+      "id": "FQ2",
+      "text": "Subscribe before the insane question!",
+      "at": "r5+1.2"
+    },
+    {
+      "id": "FQ3",
+      "text": "Comment your score out of five!",
+      "at": "out+0.4"
+    }
+  ]
+}

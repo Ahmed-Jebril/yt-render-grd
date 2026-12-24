@@ -184,6 +184,8 @@ def funk(S, cue):
 
 
 STYLES = {"poppunk": poppunk, "trap": trap, "chip": chip, "dnb": dnb, "funk": funk}
+import groove as _groove  # noqa: E402  (table-driven styles: surfrock, shanty, disco, samba ...)
+STYLES.update(_groove.STYLES)
 
 
 def make_music(style, dur, cues, out):

@@ -1,0 +1,185 @@
+{
+  "format_version": 1,
+  "channel": "Games Review Done",
+  "job_id": "GRD-S-20270114-minecraft-would-you-rather",
+  "video_type": "short",
+  "slot": {
+    "date": "2027-01-14",
+    "time": "07:00",
+    "timezone": "Australia/Sydney"
+  },
+  "related_video": "48 Minecraft Questions: Easy to INSANE (long-form, 9 Jan)",
+  "title": "Would You Rather: Minecraft Edition 🌀 No Way Back! #shorts",
+  "description": "Live in the Nether or the End? 🌀 6 Minecraft choices, 4 seconds each, and you can't go back. Mostly A or mostly B? Comment your 6 picks 👇\n\n#minecraft #wouldyourather #minecraftnether #warden #gaming #shorts\n\nThis is an opinion game, there are no wrong answers. Game info: https://www.minecraft.net",
+  "tags": [
+    "minecraft",
+    "would you rather",
+    "minecraft would you rather",
+    "nether",
+    "the end",
+    "warden",
+    "ender dragon",
+    "gaming",
+    "games review done",
+    "shorts"
+  ],
+  "pinned_comment": "Comment your 6 picks (A or B) 🌀 Nether or End: where would you live?",
+  "made_for_kids": false,
+  "skin": "portals",
+  "music": {
+    "style": "trance"
+  },
+  "content": {
+    "question": "WOULD YOU\nRATHER?",
+    "tagline": "6 portals. No way back!",
+    "rounds": [
+      {
+        "level": "PICK 1",
+        "prompt": "Your new pet is...",
+        "a": [
+          "🐉",
+          "ENDER\nDRAGON"
+        ],
+        "b": [
+          "👂",
+          "WARDEN"
+        ]
+      },
+      {
+        "level": "PICK 2",
+        "prompt": "One superpower:",
+        "a": [
+          "💎",
+          "INFINITE\nDIAMONDS"
+        ],
+        "b": [
+          "❤️",
+          "NEVER DIE\nAGAIN"
+        ]
+      },
+      {
+        "level": "PICK 3",
+        "prompt": "Play forever without:",
+        "a": [
+          "📦",
+          "NO CHESTS"
+        ],
+        "b": [
+          "🛏️",
+          "NO BEDS"
+        ]
+      },
+      {
+        "level": "PICK 4",
+        "prompt": "Which hurts more?",
+        "a": [
+          "💥",
+          "CREEPER HITS\nYOUR HOUSE"
+        ],
+        "b": [
+          "🌋",
+          "LAVA EATS\nYOUR LOOT"
+        ]
+      },
+      {
+        "level": "PICK 5",
+        "prompt": "Hard rule for life:",
+        "a": [
+          "🪵",
+          "WOODEN\nTOOLS ONLY"
+        ],
+        "b": [
+          "🛡️",
+          "NO ARMOR\nEVER"
+        ]
+      },
+      {
+        "level": "PICK 6",
+        "prompt": "Live here forever:",
+        "a": [
+          "🔥",
+          "THE\nNETHER"
+        ],
+        "b": [
+          "🌌",
+          "THE END"
+        ]
+      }
+    ],
+    "outro": {
+      "a_type": "MOSTLY A?",
+      "a_text": "THE DAREDEVIL",
+      "b_type": "MOSTLY B?",
+      "b_text": "THE SURVIVOR",
+      "comment": "Comment your 6 picks: A or B",
+      "subscribe": "SUBSCRIBE FOR PART 3"
+    }
+  },
+  "voice": {
+    "engine": "Kokoro-82M v1.0 (kokoro-onnx, CPU)",
+    "voice": "am_michael",
+    "speed": 1.05,
+    "lang": "en-us",
+    "sample_rate": 24000,
+    "file": "voice.wav",
+    "prep": "trim silence, highpass 80 Hz, loudnorm I=-14 per line"
+  },
+  "voice_file": "voice.wav",
+  "output_file": "GRD_Thu14_0700_Minecraft_Would_You_Rather.mp4",
+  "duration": 45.0,
+  "voice_lines": [
+    {
+      "id": "MP1",
+      "text": "Would you rather? Minecraft edition!",
+      "at": "intro+0.2",
+      "start": 0.2,
+      "end": 2.255
+    },
+    {
+      "id": "MP2",
+      "text": "Subscribe before the last portal!",
+      "at": "r6+0.8",
+      "start": 34.5,
+      "end": 36.461
+    },
+    {
+      "id": "MP3",
+      "text": "Mostly A, or mostly B?",
+      "at": "out+0.5",
+      "start": 40.5,
+      "end": 42.257
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.2,
+      "end": 1.198,
+      "text": "Would you rather?",
+      "line": "MP1"
+    },
+    {
+      "start": 1.198,
+      "end": 2.505,
+      "text": "Minecraft edition!",
+      "line": "MP1"
+    },
+    {
+      "start": 34.5,
+      "end": 35.48,
+      "text": "Subscribe before",
+      "line": "MP2"
+    },
+    {
+      "start": 35.48,
+      "end": 36.711,
+      "text": "the last portal!",
+      "line": "MP2"
+    },
+    {
+      "start": 40.5,
+      "end": 42.507,
+      "text": "Mostly A, or mostly B?",
+      "line": "MP3"
+    }
+  ]
+}

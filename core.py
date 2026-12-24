@@ -55,8 +55,8 @@ def font(p, s):
 
 
 _cache = {}
-def text_el(txt, fpath, size, color=WHITE, glow=PINK, glow_r=18, stroke=0, track=0):
-    key = (txt, fpath, size, color, glow, glow_r, stroke, track)
+def text_el(txt, fpath, size, color=WHITE, glow=PINK, glow_r=18, stroke=0, track=0, shadow=True):
+    key = (txt, fpath, size, color, glow, glow_r, stroke, track, shadow)
     if key in _cache:
         return _cache[key]
     f = font(fpath, size)
@@ -80,15 +80,16 @@ def text_el(txt, fpath, size, color=WHITE, glow=PINK, glow_r=18, stroke=0, track
         else:
             dd.text((pad, pad), txt, font=f, fill=fill)
     if glow:
-        g = Image.new("RGBA", lay.size, (0, 0, 0, 0))
+        g = Image.new("RGBA", lay.size, (0, 0, 0, 0) if shadow else glow + (0,))   # tinted base keeps light glows clean
         draw(ImageDraw.Draw(g), glow + (255,))
         g = g.filter(ImageFilter.GaussianBlur(glow_r))
         lay.alpha_composite(g)
         lay.alpha_composite(g)
-    sh = Image.new("RGBA", lay.size, (0, 0, 0, 0))
-    draw(ImageDraw.Draw(sh), (0, 0, 0, 160))
-    sh = sh.filter(ImageFilter.GaussianBlur(6))
-    lay.alpha_composite(sh, (0, 4))
+    if shadow:          # skins on light backgrounds pass shadow=False (SHADOW in _quiz4)
+        sh = Image.new("RGBA", lay.size, (0, 0, 0, 0))
+        draw(ImageDraw.Draw(sh), (0, 0, 0, 160))
+        sh = sh.filter(ImageFilter.GaussianBlur(6))
+        lay.alpha_composite(sh, (0, 4))
     draw(d, color + (255,))
     _cache[key] = (lay, pad)
     return lay, pad

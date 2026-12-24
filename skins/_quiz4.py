@@ -41,6 +41,8 @@ def validate(c):
 
 class Quiz4:
     BOXES = [[80, 760, 525, 1060], [555, 760, 1000, 1060], [80, 1110, 525, 1410], [555, 1110, 1000, 1410]]
+    SHADOW = True              # False on light backgrounds: no dark blur behind headline text
+    WHY_Y = 675                # centre of the one-line explanation bar shown on the reveal
     C1 = (255, 255, 255); C2 = (255, 200, 60); TXT = (255, 255, 255); GLOW = (0, 0, 0)
     LEVEL_COL = {"EASY": (60, 190, 90), "MEDIUM": (230, 170, 20), "HARD": (240, 110, 30), "INSANE": (225, 50, 50)}
 
@@ -74,7 +76,7 @@ class Quiz4:
         col = self.LEVEL_COL[lab]
         card(img, [80, 270, 640, 340], col, a, outline=(20, 20, 30), w=4, r=12, shadow=False)
         putv(img, text_el(f"ROUND {i + 1}/{self.n}  •  {lab}", INTER_BL, 38, glow=None), 360, 305, a, 1.2 - 0.2 * ease(lt / 0.3))
-        mfit(img, q, SW / 2, 470, a, 64, 940, fp=INTER_BL, color=self.TXT, glow=self.GLOW, glow_r=8)
+        mfit(img, q, SW / 2, 470, a, 64, 940, fp=INTER_BL, color=self.TXT, glow=self.GLOW, shadow=self.SHADOW, glow_r=8)
 
     def draw(self, t):
         c = self.c; o = c["outro"]
@@ -83,9 +85,9 @@ class Quiz4:
         if ph == "intro":
             ti = max(t, 1.0)
             self.intro_deco(img, t)
-            putv(img, text_el(c["game"], ANTON, 200, color=self.C2, glow=self.GLOW, glow_r=18), SW / 2, 420, fade(ti, Q_INTRO, 0, 0.1, 0.3))
-            putv(img, fit(c["title"], ANTON, 150, 980, color=self.C1, glow=self.GLOW, glow_r=14), SW / 2, 610, fade(ti, Q_INTRO, 0.1, 0.12, 0.3))
-            putv(img, fit(c["tagline"], INTER_BL, 54, 960, color=self.C1, glow=self.GLOW, glow_r=8), SW / 2, 760, fade(ti, Q_INTRO, 0.4, 0.2, 0.3))
+            putv(img, text_el(c["game"], ANTON, 200, color=self.C2, glow=self.GLOW, shadow=self.SHADOW, glow_r=18), SW / 2, 420, fade(ti, Q_INTRO, 0, 0.1, 0.3))
+            putv(img, fit(c["title"], ANTON, 150, 980, color=self.C1, glow=self.GLOW, shadow=self.SHADOW, glow_r=14), SW / 2, 610, fade(ti, Q_INTRO, 0.1, 0.12, 0.3))
+            putv(img, fit(c["tagline"], INTER_BL, 54, 960, color=self.C1, glow=self.GLOW, shadow=self.SHADOW, glow_r=8), SW / 2, 760, fade(ti, Q_INTRO, 0.4, 0.2, 0.3))
             for k in range(4):
                 b = self.BOXES[k]
                 self.option(img, k, [b[0], b[1] + 140, b[2], b[3] + 80], "?", fade(ti, Q_INTRO, 0.3 + k * 0.08, 0.12, 0.3), 0, 0, t)
@@ -103,13 +105,13 @@ class Quiz4:
             if rev:
                 ra = fade(lt, Q_STEP, Q_REV, 0.1, 0.25)
                 self.reveal_fx(img, lt - Q_REV, self.BOXES[r["answer"]], ra)
-                card(img, [70, 640, 1010, 710], (20, 20, 30), ra, outline=self.C2, w=4, r=14, shadow=False)
-                putv(img, fit(r["why"], INTER_BL, 38, 900, glow=None), SW / 2, 675, ra)
+                card(img, [70, self.WHY_Y - 35, 1010, self.WHY_Y + 35], (20, 20, 30), ra, outline=self.C2, w=4, r=14, shadow=False)
+                putv(img, fit(r["why"], INTER_BL, 38, 900, glow=None), SW / 2, self.WHY_Y, ra)
         else:
             self.outro_deco(img, lt)
-            putv(img, text_el(o["line1"], ANTON, 170, color=self.C1, glow=self.GLOW, glow_r=14), SW / 2, 480, fade(lt, Q_OUT, 0, 0.25, 0.6))
-            putv(img, fit(o["line2"], ANTON, 150, 980, color=self.C2, glow=self.GLOW, glow_r=16), SW / 2, 660, fade(lt, Q_OUT, 0.2, 0.25, 0.6))
-            putv(img, fit(o["comment"], INTER_BL, 52, 960, color=self.C1, glow=self.GLOW, glow_r=8), SW / 2, 810, fade(lt, Q_OUT, 0.5, 0.25, 0.6))
+            putv(img, text_el(o["line1"], ANTON, 170, color=self.C1, glow=self.GLOW, shadow=self.SHADOW, glow_r=14), SW / 2, 480, fade(lt, Q_OUT, 0, 0.25, 0.6))
+            putv(img, fit(o["line2"], ANTON, 150, 980, color=self.C2, glow=self.GLOW, shadow=self.SHADOW, glow_r=16), SW / 2, 660, fade(lt, Q_OUT, 0.2, 0.25, 0.6))
+            putv(img, fit(o["comment"], INTER_BL, 52, 960, color=self.C1, glow=self.GLOW, shadow=self.SHADOW, glow_r=8), SW / 2, 810, fade(lt, Q_OUT, 0.5, 0.25, 0.6))
             sa = fade(lt, Q_OUT, 0.9, 0.25, 0.6)
             card(img, [170, 910, 910, 1030], (225, 40, 40), sa, outline=(20, 20, 30), w=6, r=16)
             putv(img, text_el(o["subscribe"], INTER_BL, 50, glow=None), SW / 2, 970, sa)

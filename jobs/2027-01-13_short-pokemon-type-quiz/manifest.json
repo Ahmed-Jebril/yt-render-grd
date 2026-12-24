@@ -1,0 +1,177 @@
+{
+  "format_version": 1,
+  "channel": "Games Review Done",
+  "job_id": "GRD-S-20270113-pokemon-type-quiz",
+  "video_type": "short",
+  "slot": {
+    "date": "2027-01-13",
+    "time": "07:00",
+    "timezone": "Australia/Sydney"
+  },
+  "related_video": "48 Minecraft Questions: Easy to INSANE (long-form, 9 Jan)",
+  "title": "Pokémon Type Quiz: Can You Get 5/5? 🧪 #shorts",
+  "description": "How well do you know your Pokémon types? 🧪 5 questions from easy to insane: weaknesses, immunities and one 4x surprise. Answer before the lab overheats! Comment your score 👇\n\n#pokemon #pokemonquiz #charizard #pokemontypes #gaming #shorts\n\nSources (checked 24 Dec 2026):\n• Type chart (18 types, Electric's only weakness, Ghost's immunities): https://pokemondb.net/type\n• Charizard takes 4x damage from Rock: https://pokemondb.net/pokedex/charizard\n\nAnswers: Water · Ground · 18 · Normal · Rock",
+  "tags": [
+    "pokemon",
+    "pokemon quiz",
+    "pokemon types",
+    "type chart",
+    "charizard",
+    "pokemon trivia",
+    "gaming quiz",
+    "games review done",
+    "shorts"
+  ],
+  "pinned_comment": "What did you score? 🧪 What is your favourite Pokémon type?",
+  "made_for_kids": false,
+  "skin": "lab",
+  "music": {
+    "style": "synthpop"
+  },
+  "content": {
+    "game": "POKÉMON",
+    "title": "TYPE QUIZ",
+    "tagline": "Trainers get 5/5. Do you?",
+    "rounds": [
+      {
+        "level": "EASY",
+        "question": "Which type is super\neffective against FIRE?",
+        "options": [
+          "GRASS",
+          "WATER",
+          "ICE",
+          "BUG"
+        ],
+        "answer": 1,
+        "why": "Water, Ground and Rock all beat Fire"
+      },
+      {
+        "level": "EASY",
+        "question": "What is Electric's\nONLY weakness?",
+        "options": [
+          "GROUND",
+          "WATER",
+          "FLYING",
+          "STEEL"
+        ],
+        "answer": 0,
+        "why": "Ground, and it's immune to Electric too"
+      },
+      {
+        "level": "MEDIUM",
+        "question": "How many Pokémon\ntypes are there?",
+        "options": [
+          "15",
+          "16",
+          "18",
+          "20"
+        ],
+        "answer": 2,
+        "why": "18 types in the type chart"
+      },
+      {
+        "level": "HARD",
+        "question": "Which type can't\nhurt a pure GHOST?",
+        "options": [
+          "DARK",
+          "FIRE",
+          "PSYCHIC",
+          "NORMAL"
+        ],
+        "answer": 3,
+        "why": "Normal and Fighting moves do nothing"
+      },
+      {
+        "level": "INSANE",
+        "question": "Charizard takes 4x\ndamage from which type?",
+        "options": [
+          "WATER",
+          "ELECTRIC",
+          "ROCK",
+          "ICE"
+        ],
+        "answer": 2,
+        "why": "Fire/Flying: Rock hits for 4x"
+      }
+    ],
+    "outro": {
+      "line1": "HOW MANY",
+      "line2": "DID YOU GET?",
+      "comment": "Comment your score _/5",
+      "subscribe": "SUBSCRIBE FOR PART 2"
+    }
+  },
+  "voice": {
+    "engine": "Kokoro-82M v1.0 (kokoro-onnx, CPU)",
+    "voice": "am_michael",
+    "speed": 1.05,
+    "lang": "en-us",
+    "sample_rate": 24000,
+    "file": "voice.wav",
+    "prep": "trim silence, highpass 80 Hz, loudnorm I=-14 per line"
+  },
+  "voice_file": "voice.wav",
+  "output_file": "GRD_Wed13_0700_Pokemon_Type_Quiz.mp4",
+  "duration": 45.0,
+  "voice_lines": [
+    {
+      "id": "PL1",
+      "text": "Pokémon type quiz. Get all five!",
+      "at": "intro+0.3",
+      "start": 0.3,
+      "end": 2.643
+    },
+    {
+      "id": "PL2",
+      "text": "Subscribe before the insane one!",
+      "at": "r5+1.2",
+      "start": 34.0,
+      "end": 35.892
+    },
+    {
+      "id": "PL3",
+      "text": "Comment your score out of five!",
+      "at": "out+0.4",
+      "start": 40.8,
+      "end": 42.38
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.3,
+      "end": 1.66,
+      "text": "Pokémon type quiz.",
+      "line": "PL1"
+    },
+    {
+      "start": 1.66,
+      "end": 2.893,
+      "text": "Get all five!",
+      "line": "PL1"
+    },
+    {
+      "start": 34.0,
+      "end": 34.977,
+      "text": "Subscribe before",
+      "line": "PL2"
+    },
+    {
+      "start": 34.977,
+      "end": 36.142,
+      "text": "the insane one!",
+      "line": "PL2"
+    },
+    {
+      "start": 40.8,
+      "end": 41.748,
+      "text": "Comment your score",
+      "line": "PL3"
+    },
+    {
+      "start": 41.748,
+      "end": 42.63,
+      "text": "out of five!",
+      "line": "PL3"
+    }
+  ]
+}

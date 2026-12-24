@@ -1,0 +1,191 @@
+{
+  "format_version": 1,
+  "channel": "Games Review Done",
+  "job_id": "GRD-S-20270108-ea-fc-would-you-rather",
+  "video_type": "short",
+  "slot": {
+    "date": "2027-01-08",
+    "time": "07:00",
+    "timezone": "Australia/Sydney"
+  },
+  "related_video": "Most-Visited Roblox Games Ever, Ranked (long-form, 2 Jan)",
+  "title": "Would You Rather: EA FC Edition ⚽ Pick Before the Decision! #shorts",
+  "description": "Prime Messi or prime Ronaldo? ⚽ 6 brutal EA FC choices, 4 seconds each. Make your call before the review is over! Comment your 6 picks 👇\n\n#eafc #wouldyourather #ultimateteam #football #soccer #gaming #shorts\n\nThis is an opinion game, there are no wrong answers. Game info: https://www.ea.com/games/ea-sports-fc",
+  "tags": [
+    "ea fc",
+    "would you rather",
+    "ea sports fc",
+    "ultimate team",
+    "messi or ronaldo",
+    "football quiz",
+    "soccer",
+    "gaming",
+    "games review done",
+    "shorts"
+  ],
+  "pinned_comment": "Comment your 6 picks (A or B) ⚽ Messi or Ronaldo: who gets your vote?",
+  "made_for_kids": false,
+  "skin": "varroom",
+  "music": {
+    "style": "acidhouse"
+  },
+  "content": {
+    "question": "WOULD YOU\nRATHER?",
+    "tagline": "6 football calls. No skipping!",
+    "rounds": [
+      {
+        "level": "PICK 1",
+        "prompt": "In Ultimate Team, take:",
+        "a": [
+          "📦",
+          "UNLIMITED\nPACKS"
+        ],
+        "b": [
+          "🪙",
+          "UNLIMITED\nCOINS"
+        ]
+      },
+      {
+        "level": "PICK 2",
+        "prompt": "Add one to your squad:",
+        "a": [
+          "🎯",
+          "99-RATED\nSTRIKER"
+        ],
+        "b": [
+          "🧤",
+          "99-RATED\nKEEPER"
+        ]
+      },
+      {
+        "level": "PICK 3",
+        "prompt": "Win one in Career Mode:",
+        "a": [
+          "🏆",
+          "CHAMPIONS\nLEAGUE"
+        ],
+        "b": [
+          "🌍",
+          "WORLD\nCUP"
+        ]
+      },
+      {
+        "level": "PICK 4",
+        "prompt": "Which hurts more?",
+        "a": [
+          "😭",
+          "LOSE\n5-0"
+        ],
+        "b": [
+          "💔",
+          "LOSE ON\nPENALTIES"
+        ]
+      },
+      {
+        "level": "PICK 5",
+        "prompt": "Never use this again:",
+        "a": [
+          "🌀",
+          "NO SKILL\nMOVES"
+        ],
+        "b": [
+          "💨",
+          "NO\nSPRINTING"
+        ]
+      },
+      {
+        "level": "PICK 6",
+        "prompt": "Play one match as...",
+        "a": [
+          "🐐",
+          "PRIME\nMESSI"
+        ],
+        "b": [
+          "👑",
+          "PRIME\nRONALDO"
+        ]
+      }
+    ],
+    "outro": {
+      "a_type": "MOSTLY A?",
+      "a_text": "THE STAR",
+      "b_type": "MOSTLY B?",
+      "b_text": "THE CAPTAIN",
+      "comment": "Comment your 6 picks: A or B",
+      "subscribe": "SUBSCRIBE FOR PART 2"
+    }
+  },
+  "voice": {
+    "engine": "Kokoro-82M v1.0 (kokoro-onnx, CPU)",
+    "voice": "am_michael",
+    "speed": 1.05,
+    "lang": "en-us",
+    "sample_rate": 24000,
+    "file": "voice.wav",
+    "prep": "trim silence, highpass 80 Hz, loudnorm I=-14 per line"
+  },
+  "voice_file": "voice.wav",
+  "output_file": "GRD_Fri08_0700_EA_FC_Would_You_Rather.mp4",
+  "duration": 45.0,
+  "voice_lines": [
+    {
+      "id": "VR1",
+      "text": "Would you rather? Football edition!",
+      "at": "intro+0.2",
+      "start": 0.2,
+      "end": 2.025
+    },
+    {
+      "id": "VR2",
+      "text": "Subscribe before the final call!",
+      "at": "r6+0.8",
+      "start": 34.5,
+      "end": 36.476
+    },
+    {
+      "id": "VR3",
+      "text": "Which pick was the hardest?",
+      "at": "out+0.5",
+      "start": 40.5,
+      "end": 41.985
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.2,
+      "end": 1.113,
+      "text": "Would you rather?",
+      "line": "VR1"
+    },
+    {
+      "start": 1.113,
+      "end": 2.275,
+      "text": "Football edition!",
+      "line": "VR1"
+    },
+    {
+      "start": 34.5,
+      "end": 35.52,
+      "text": "Subscribe before",
+      "line": "VR2"
+    },
+    {
+      "start": 35.52,
+      "end": 36.726,
+      "text": "the final call!",
+      "line": "VR2"
+    },
+    {
+      "start": 40.5,
+      "end": 41.071,
+      "text": "Which pick",
+      "line": "VR3"
+    },
+    {
+      "start": 41.071,
+      "end": 42.235,
+      "text": "was the hardest?",
+      "line": "VR3"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "format_version": 1,
+  "channel": "Games Review Done",
+  "job_id": "GRD-S-20270109-roblox-candy-quiz",
+  "video_type": "short",
+  "slot": {
+    "date": "2027-01-09",
+    "time": "07:00",
+    "timezone": "Australia/Sydney"
+  },
+  "related_video": "Most-Visited Roblox Games Ever, Ranked (long-form, 2 Jan)",
+  "title": "Roblox Quiz: Only Real Fans Get 5/5 🍬 #shorts",
+  "description": "5 Roblox questions from easy to insane 🍬 Grow a Garden, Adopt Me!, the most-visited game ever and the first one to hit a billion visits. Answer before the chocolate is gone! Comment your score 👇\n\n#roblox #robloxquiz #brookhaven #growagarden #adoptme #gaming #shorts\n\nSources (checked 24 Dec 2026):\n• Grow a Garden, visits and creation dates: https://rblxstat.com/lists/most-visited-roblox-games\n• Adopt Me! pets hatch from eggs: https://en.wikipedia.org/wiki/Adopt_Me!\n• MeepCity was the first Roblox game to pass 1 billion visits: https://en.wikipedia.org/wiki/List_of_Roblox_games\n\nAnswers: Grow a Garden · Eggs · Brookhaven · Murder Mystery 2 (2014) · MeepCity",
+  "tags": [
+    "roblox",
+    "roblox quiz",
+    "roblox trivia",
+    "brookhaven",
+    "adopt me",
+    "grow a garden",
+    "meepcity",
+    "gaming quiz",
+    "games review done",
+    "shorts"
+  ],
+  "pinned_comment": "What did you score? 🍬 Which Roblox game should get its own quiz?",
+  "made_for_kids": false,
+  "skin": "candy",
+  "music": {
+    "style": "hyperpop"
+  },
+  "output_file": "GRD_Sat09_0700_Roblox_Candy_Quiz.mp4",
+  "content": {
+    "game": "ROBLOX",
+    "title": "CANDY QUIZ",
+    "tagline": "Only real fans get 5/5!",
+    "rounds": [
+      {
+        "level": "EASY",
+        "question": "Which game is about planting\nseeds and selling the harvest?",
+        "options": [
+          "DOORS",
+          "GROW A GARDEN",
+          "JAILBREAK",
+          "PIGGY"
+        ],
+        "answer": 1,
+        "why": "Grow a Garden arrived in March 2025"
+      },
+      {
+        "level": "EASY",
+        "question": "What do Adopt Me!\npets hatch from?",
+        "options": [
+          "EGGS",
+          "GIFT BOXES",
+          "CAPSULES",
+          "FLOWERS"
+        ],
+        "answer": 0,
+        "why": "The starter egg gives a dog or a cat"
+      },
+      {
+        "level": "MEDIUM",
+        "question": "Which Roblox game has\nthe MOST visits ever?",
+        "options": [
+          "BLOX FRUITS",
+          "ADOPT ME!",
+          "BROOKHAVEN",
+          "TOWER OF HELL"
+        ],
+        "answer": 2,
+        "why": "Over 90 billion visits (Dec 2026)"
+      },
+      {
+        "level": "HARD",
+        "question": "Which game was\ncreated FIRST?",
+        "options": [
+          "ADOPT ME!",
+          "BROOKHAVEN",
+          "BLOX FRUITS",
+          "MURDER MYSTERY 2"
+        ],
+        "answer": 3,
+        "why": "Murder Mystery 2 dates back to 2014"
+      },
+      {
+        "level": "INSANE",
+        "question": "First Roblox game to pass\n1 BILLION visits?",
+        "options": [
+          "MEEPCITY",
+          "JAILBREAK",
+          "ADOPT ME!",
+          "ROYALE HIGH"
+        ],
+        "answer": 0,
+        "why": "MeepCity got there first"
+      }
+    ],
+    "outro": {
+      "line1": "HOW MANY",
+      "line2": "DID YOU GET?",
+      "comment": "Comment your score _/5",
+      "subscribe": "SUBSCRIBE FOR PART 2"
+    }
+  },
+  "lines": [
+    {
+      "id": "RC1",
+      "text": "Roblox quiz. Real fans get five!",
+      "at": "intro+0.3"
+    },
+    {
+      "id": "RC2",
+      "text": "Subscribe before the insane one!",
+      "at": "r5+1.2"
+    },
+    {
+      "id": "RC3",
+      "text": "Comment your score out of five!",
+      "at": "out+0.4"
+    }
+  ]
+}

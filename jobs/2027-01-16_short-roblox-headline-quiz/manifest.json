@@ -1,0 +1,178 @@
+{
+  "format_version": 1,
+  "channel": "Games Review Done",
+  "job_id": "GRD-S-20270116-roblox-headline-quiz",
+  "video_type": "short",
+  "slot": {
+    "date": "2027-01-16",
+    "time": "07:00",
+    "timezone": "Australia/Sydney"
+  },
+  "related_video": "48 Minecraft Questions: Easy to INSANE (long-form, 9 Jan)",
+  "title": "Guess the Roblox Game From the HEADLINE 📰 5/5? #shorts",
+  "description": "5 breaking headlines, 5 Roblox games 📰 Can you guess them all before we go off air? It gets harder every round! Comment your score 👇\n\n#roblox #robloxquiz #guessthegame #doors #towerofhell #gaming #shorts\n\nSources (checked 24 Dec 2026):\n• Steal a Brainrot: https://en.wikipedia.org/wiki/Steal_a_Brainrot\n• BedWars, Tower of Hell and Brookhaven: https://www.pocketgamer.com/roblox/best-games/\n• DOORS: https://en.wikipedia.org/wiki/Doors_(video_game)\n• Voldex bought Brookhaven in February 2025: https://en.wikipedia.org/wiki/List_of_Roblox_games\n\nThe headlines are jokes based on how each game plays.\nAnswers: Steal a Brainrot · BedWars · DOORS · Tower of Hell · Brookhaven",
+  "tags": [
+    "roblox",
+    "roblox quiz",
+    "guess the game",
+    "guess the roblox game",
+    "doors",
+    "tower of hell",
+    "brookhaven",
+    "steal a brainrot",
+    "games review done",
+    "shorts"
+  ],
+  "pinned_comment": "What did you score? 📰 Write a headline for YOUR favourite Roblox game!",
+  "made_for_kids": false,
+  "skin": "newsroom",
+  "music": {
+    "style": "newsbeat"
+  },
+  "content": {
+    "game": "ROBLOX",
+    "title": "HEADLINE QUIZ",
+    "tagline": "Guess the game! 5/5?",
+    "rounds": [
+      {
+        "level": "EASY",
+        "question": "“BRAINROTS STOLEN\nFROM BASE OVERNIGHT!”",
+        "options": [
+          "ADOPT ME!",
+          "STEAL A BRAINROT",
+          "MEEPCITY",
+          "PIGGY"
+        ],
+        "answer": 1,
+        "why": "Buy them, then guard your base"
+      },
+      {
+        "level": "EASY",
+        "question": "“BED DESTROYED: PLAYER\nCAN'T RESPAWN!”",
+        "options": [
+          "BEDWARS",
+          "RIVALS",
+          "BROOKHAVEN",
+          "JAILBREAK"
+        ],
+        "answer": 0,
+        "why": "No bed means no more respawns"
+      },
+      {
+        "level": "MEDIUM",
+        "question": "“GUESTS TRAPPED IN\nCREATURE-FILLED HOTEL!”",
+        "options": [
+          "PIGGY",
+          "EVADE",
+          "DOORS",
+          "BLOXBURG"
+        ],
+        "answer": 2,
+        "why": "The first floor is called The Hotel"
+      },
+      {
+        "level": "HARD",
+        "question": "“SIX-SECTION TOWER\nCHANGES AGAIN!”",
+        "options": [
+          "BLOX FRUITS",
+          "DOORS",
+          "JAILBREAK",
+          "TOWER OF HELL"
+        ],
+        "answer": 3,
+        "why": "The tower is randomly generated"
+      },
+      {
+        "level": "INSANE",
+        "question": "“VOLDEX BUYS FAMOUS\nROLEPLAY TOWN!”",
+        "options": [
+          "BROOKHAVEN",
+          "BLOXBURG",
+          "ADOPT ME!",
+          "ROYALE HIGH"
+        ],
+        "answer": 0,
+        "why": "Voldex bought Brookhaven in Feb 2025"
+      }
+    ],
+    "outro": {
+      "line1": "HOW MANY",
+      "line2": "DID YOU GUESS?",
+      "comment": "Comment your score _/5",
+      "subscribe": "SUBSCRIBE FOR PART 2"
+    }
+  },
+  "voice": {
+    "engine": "Kokoro-82M v1.0 (kokoro-onnx, CPU)",
+    "voice": "am_michael",
+    "speed": 1.05,
+    "lang": "en-us",
+    "sample_rate": 24000,
+    "file": "voice.wav",
+    "prep": "trim silence, highpass 80 Hz, loudnorm I=-14 per line"
+  },
+  "voice_file": "voice.wav",
+  "output_file": "GRD_Sat16_0700_Roblox_Headline_Quiz.mp4",
+  "duration": 45.0,
+  "voice_lines": [
+    {
+      "id": "RN1",
+      "text": "Breaking news! Guess the Roblox game!",
+      "at": "intro+0.3",
+      "start": 0.3,
+      "end": 2.658
+    },
+    {
+      "id": "RN2",
+      "text": "Subscribe before the final headline!",
+      "at": "r5+1.2",
+      "start": 34.0,
+      "end": 36.143
+    },
+    {
+      "id": "RN3",
+      "text": "Comment your score out of five!",
+      "at": "out+0.4",
+      "start": 40.8,
+      "end": 42.38
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.3,
+      "end": 1.217,
+      "text": "Breaking news!",
+      "line": "RN1"
+    },
+    {
+      "start": 1.217,
+      "end": 2.908,
+      "text": "Guess the Roblox game!",
+      "line": "RN1"
+    },
+    {
+      "start": 34.0,
+      "end": 34.98,
+      "text": "Subscribe before",
+      "line": "RN2"
+    },
+    {
+      "start": 34.98,
+      "end": 36.393,
+      "text": "the final headline!",
+      "line": "RN2"
+    },
+    {
+      "start": 40.8,
+      "end": 41.748,
+      "text": "Comment your score",
+      "line": "RN3"
+    },
+    {
+      "start": 41.748,
+      "end": 42.63,
+      "text": "out of five!",
+      "line": "RN3"
+    }
+  ]
+}
